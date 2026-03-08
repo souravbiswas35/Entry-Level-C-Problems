@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+    int X, Y;
+    printf ("Enter Two Numbers = ");
+    scanf ("%d %d", &X, &Y);
+    if (X==Y)
+        {printf (" %d is equal to %d.", X, Y);}
+    else if (X>Y)
+        {printf (" %d is greater than %d.", X, Y);}
+    else
+        {printf (" %d is less than %d.", X, Y);}
+    return 0;
+}
